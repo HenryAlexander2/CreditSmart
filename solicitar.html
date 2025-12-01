@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CreditSmart - Solicitar Crédito</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+
+  <body>
+    <!-- NAVBAR -->
+    <header class="navbar">
+      <div class="navbar__logo">CreditSmart</div>
+      <nav class="navbar__links">
+        <a href="index.html">Inicio</a>
+        <a href="simulador.html">Simulador</a>
+        <a href="solicitar.html">Solicitar Crédito</a>
+      </nav>
+    </header>
+
+    <main>
+      <!-- CONTENEDOR GENERAL -->
+      <div class="container">
+        <!-- HERO -->
+        <section class="hero">
+          <h1>Solicitud de Crédito</h1>
+          <p>Completa la información para enviar tu solicitud.</p>
+        </section>
+
+        <!-- FORMULARIO GENERAL -->
+        <form class="form">
+          <!-- DATOS PERSONALES -->
+          <fieldset class="form-section">
+            <legend>Datos Personales</legend>
+
+            <label for="nombre">Nombre completo</label>
+            <input id="nombre" type="text" required class="form-input" />
+
+            <label for="cedula">Cédula</label>
+            <input id="cedula" type="number" required class="form-input" />
+
+            <label for="email">Email</label>
+            <input id="email" type="email" required class="form-input" />
+
+            <label for="telefono">Teléfono</label>
+            <input id="telefono" type="tel" required class="form-input" />
+          </fieldset>
+
+          <!-- DATOS DEL CRÉDITO -->
+          <fieldset class="form-section">
+            <legend>Datos del Crédito</legend>
+
+            <label for="tipoCredito">Tipo de crédito</label>
+            <select id="tipoCredito" required class="form-input">
+              <option value="">Seleccionar...</option>
+              <option>Crédito Libre Inversión</option>
+              <option>Crédito Vehículo</option>
+              <option>Crédito Vivienda</option>
+              <option>Crédito Educativo</option>
+              <option>Crédito Empresarial</option>
+            </select>
+
+            <label for="monto">Monto solicitado</label>
+            <input id="monto" type="number" required class="form-input" />
+
+            <label for="plazo">Plazo</label>
+            <select id="plazo" required class="form-input">
+              <option value="">Seleccionar...</option>
+              <option>12 meses</option>
+              <option>24 meses</option>
+              <option>36 meses</option>
+              <option>48 meses</option>
+              <option>60 meses</option>
+            </select>
+
+            <label for="destino">Destino del crédito</label>
+            <textarea id="destino" required class="form-input"></textarea>
+          </fieldset>
+
+          <!-- DATOS LABORALES -->
+          <fieldset class="form-section">
+            <legend>Datos Laborales</legend>
+
+            <label for="empresa">Empresa donde trabaja</label>
+            <input id="empresa" type="text" required class="form-input" />
+
+            <label for="cargo">Cargo</label>
+            <input id="cargo" type="text" required class="form-input" />
+
+            <label for="ingresos">Ingresos mensuales</label>
+            <input id="ingresos" type="number" required class="form-input" />
+          </fieldset>
+        </form>
+      </div>
+    </main>
+  </body>
+</html>

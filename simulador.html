@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CreditSmart - Simulador</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <script src="script.js"></script>
+
+  <body>
+    <!-- NAVBAR -->
+    <header class="navbar">
+      <div class="navbar__logo">CreditSmart</div>
+      <nav class="navbar__links">
+        <a href="index.html">Inicio</a>
+        <a href="simulador.html">Simulador</a>
+        <a href="solicitar.html">Solicitar Crédito</a>
+      </nav>
+    </header>
+
+    <main>
+      <!-- CONTENEDOR GENERAL -->
+      <div class="container">
+        <!-- HERO -->
+        <section class="hero">
+          <h1>Simulador de Créditos</h1>
+          <p>Filtra créditos según tus necesidades.</p>
+        </section>
+
+        <!-- FORMULARIO REAL DEL SIMULADOR -->
+        <section class="simulator">
+          <form class="simulator__form" id="simForm">
+            <!-- Tipo de crédito -->
+            <select id="tipoCredito" class="simulator__select" required>
+              <option value="">Seleccionar tipo de crédito</option>
+              <option value="inversion">Crédito Libre Inversión</option>
+              <option value="vehiculo">Crédito Vehículo</option>
+              <option value="vivienda">Crédito Vivienda</option>
+              <option value="educativo">Crédito Educativo</option>
+              <option value="empresarial">Crédito Empresarial</option>
+            </select>
+
+            <!-- Monto -->
+            <input
+              type="number"
+              id="monto"
+              class="simulator__input"
+              placeholder="Monto a solicitar"
+              required
+            />
+
+            <!-- Cuotas -->
+            <input
+              type="number"
+              id="cuotas"
+              class="simulator__input"
+              placeholder="Número de cuotas"
+              required
+            />
+
+            <button type="submit" class="simulator__button">Calcular</button>
+          </form>
+        </section>
+
+        <!-- RESULTADO -->
+        <section id="resultado"></section>
+
+        <!-- TABLA -->
+        <section id="tablaAmortizacion"></section>
+      </div>
+    </main>
+    <section id="tablaAmortizacion"></section>
+    <script src="script.js"></script>
+  </body>
+</html>
