@@ -32,7 +32,7 @@
         </section>
 
         <!-- FORMULARIO GENERAL -->
-        <form class="form">
+        <form class="form" id="solicitudForm">
           <!-- DATOS PERSONALES -->
           <fieldset class="form-section">
             <legend>Datos Personales</legend>
@@ -49,6 +49,7 @@
             <label for="telefono">Teléfono</label>
             <input id="telefono" type="tel" required class="form-input" />
           </fieldset>
+          <!-- (Botones movidos más abajo para mantener el flujo correcto del formulario) -->
 
           <!-- DATOS DEL CRÉDITO -->
           <fieldset class="form-section">
@@ -80,6 +81,7 @@
             <label for="destino">Destino del crédito</label>
             <textarea id="destino" required class="form-input"></textarea>
           </fieldset>
+          <!-- botones temporalmente removidos - serán colocados al final del formulario -->
 
           <!-- DATOS LABORALES -->
           <fieldset class="form-section">
@@ -94,6 +96,27 @@
             <label for="ingresos">Ingresos mensuales</label>
             <input id="ingresos" type="number" required class="form-input" />
           </fieldset>
+
+          <!-- ACCIONES DEL FORMULARIO: botones listos para migrar a React -->
+          <div class="form-buttons">
+            <button
+              type="submit"
+              id="submitSolicitud"
+              data-component="submit-solicitud"
+              class="btn-submit"
+            >
+              Enviar solicitud
+            </button>
+
+            <button
+              type="reset"
+              id="resetSolicitud"
+              data-component="reset-solicitud"
+              class="btn-reset"
+            >
+              Limpiar
+            </button>
+          </div>
         </form>
       </div>
     </main>
