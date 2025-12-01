@@ -9,13 +9,24 @@
       href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap"
       rel="stylesheet"
     />
+    <script src="script.js" defer></script>
   </head>
 
   <body>
-    <!-- NAVBAR -->
     <header class="navbar">
       <div class="navbar__logo">CreditSmart</div>
-      <nav class="navbar__links">
+
+      <button
+        class="hamburger-menu"
+        data-menu-toggle="menu-main"
+        aria-expanded="false"
+      >
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+
+      <nav class="navbar__links nav-menu" data-menu-target="menu-main">
         <a href="index.html">Inicio</a>
         <a href="simulador.html">Simulador</a>
         <a href="solicitar.html">Solicitar Crédito</a>
@@ -23,17 +34,13 @@
     </header>
 
     <main>
-      <!-- CONTENEDOR GENERAL -->
       <div class="container">
-        <!-- HERO -->
         <section class="hero">
           <h1>Catálogo de Créditos</h1>
           <p>Explora nuestras opciones de financiación disponibles.</p>
         </section>
 
-        <!-- TARJETAS -->
         <section class="cards-grid" id="creditCards">
-          <!-- Tarjeta 1 -->
           <article class="card">
             <div class="card__icon">💳</div>
             <h3 class="card__title">Crédito Libre Inversión</h3>
@@ -45,7 +52,6 @@
             <button class="card__button">Solicitar</button>
           </article>
 
-          <!-- Tarjeta 2 -->
           <article class="card">
             <div class="card__icon">🚗</div>
             <h3 class="card__title">Crédito Vehículo</h3>
@@ -57,7 +63,6 @@
             <button class="card__button">Solicitar</button>
           </article>
 
-          <!-- Tarjeta 3 -->
           <article class="card">
             <div class="card__icon">🏠</div>
             <h3 class="card__title">Crédito Vivienda</h3>
@@ -69,7 +74,6 @@
             <button class="card__button">Solicitar</button>
           </article>
 
-          <!-- Tarjeta 4 -->
           <article class="card">
             <div class="card__icon">🎓</div>
             <h3 class="card__title">Crédito Educativo</h3>
@@ -81,7 +85,6 @@
             <button class="card__button">Solicitar</button>
           </article>
 
-          <!-- Tarjeta 5 -->
           <article class="card">
             <div class="card__icon">🏢</div>
             <h3 class="card__title">Crédito Empresarial</h3>

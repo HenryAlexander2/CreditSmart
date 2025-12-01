@@ -12,10 +12,20 @@
   </head>
 
   <body>
-    <!-- NAVBAR -->
     <header class="navbar">
       <div class="navbar__logo">CreditSmart</div>
-      <nav class="navbar__links">
+
+      <button
+        class="hamburger-menu"
+        data-menu-toggle="menu-main"
+        aria-expanded="false"
+      >
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+
+      <nav class="navbar__links nav-menu" data-menu-target="menu-main">
         <a href="index.html">Inicio</a>
         <a href="simulador.html">Simulador</a>
         <a href="solicitar.html">Solicitar Crédito</a>
@@ -23,20 +33,15 @@
     </header>
 
     <main>
-      <!-- CONTENEDOR GENERAL -->
       <div class="container">
-        <!-- HERO -->
         <section class="hero">
           <h1>Solicitud de Crédito</h1>
           <p>Completa la información para enviar tu solicitud.</p>
         </section>
 
-        <!-- FORMULARIO GENERAL -->
         <form class="form" id="solicitudForm">
-          <!-- DATOS PERSONALES -->
           <fieldset class="form-section">
             <legend>Datos Personales</legend>
-
             <label for="nombre">Nombre completo</label>
             <input id="nombre" type="text" required class="form-input" />
 
@@ -49,9 +54,7 @@
             <label for="telefono">Teléfono</label>
             <input id="telefono" type="tel" required class="form-input" />
           </fieldset>
-          <!-- (Botones movidos más abajo para mantener el flujo correcto del formulario) -->
 
-          <!-- DATOS DEL CRÉDITO -->
           <fieldset class="form-section">
             <legend>Datos del Crédito</legend>
 
@@ -81,9 +84,7 @@
             <label for="destino">Destino del crédito</label>
             <textarea id="destino" required class="form-input"></textarea>
           </fieldset>
-          <!-- botones temporalmente removidos - serán colocados al final del formulario -->
 
-          <!-- DATOS LABORALES -->
           <fieldset class="form-section">
             <legend>Datos Laborales</legend>
 
@@ -97,7 +98,6 @@
             <input id="ingresos" type="number" required class="form-input" />
           </fieldset>
 
-          <!-- ACCIONES DEL FORMULARIO: botones listos para migrar a React -->
           <div class="form-buttons">
             <button
               type="submit"
@@ -120,5 +120,6 @@
         </form>
       </div>
     </main>
+    <script src="script.js"></script>
   </body>
 </html>
